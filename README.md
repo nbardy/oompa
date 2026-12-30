@@ -1,5 +1,8 @@
 # oompa
 
+> [!WARNING]
+> **Deprecated:** `oompa` is deprecated and no longer actively maintained. Its multi-agent swarm and workflow runner now lives on as **Buddies Expeditions** in [nbardy/buddies](https://github.com/nbardy/buddies) (see [Expeditions Design](https://github.com/nbardy/buddies/blob/main/docs/expeditions/DESIGN.md)).
+
 ![Oompa Loompas building code](docs/resources/oompa-banner.png)
 
 *Getting your ralphs to work together*
